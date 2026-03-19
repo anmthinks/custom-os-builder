@@ -1,0 +1,6 @@
+*.iso
+*.log
+tmp/
+cache/
+repack_tmp/
+test_root/
